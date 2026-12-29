@@ -12,7 +12,7 @@ site_theme               : "dirt" # The available themes options are "default", 
 title                    : "Yoonsoo Nam (남윤수)"
 title_separator          : "-"
 name                     : &name "Yoonsoo Nam"
-description              : &description "PostDoc @ KAIST"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Prof @ Sogang"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://yoonsoonam119.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -28,9 +28,9 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "Looking for simple ways to understand neural networks"
   location         : "Seoul/Korea"
-  employer         : "KAIST (Korea Advanced Institute of Science and Technology)"
+  employer         : "Sogang University"
   uri              : # URL
-  email            : "yoonsoo.nam@kaist.ac.kr" 
+  email            : "ys.nam@sogang.ac.kr" 
 
   # Academic websites
   #academia         : # URL
