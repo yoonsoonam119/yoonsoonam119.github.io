@@ -1,3 +1,4 @@
+---
 title: "The Sign Code: The Hidden Binary Nature of Deep Networks"
 collection: publications
 category: conferences
@@ -9,3 +10,4 @@ venue: 'NeurIPS 2026 (Oral)'
 paperurl: 'https://openreview.net/forum?id=4WN4vV8RCR'
 bibtexurl: 'https://openreview.net/forum?id=4WN4vV8RCR'
 #citation: 'Niclas Alexander Göring, Shuofeng Zhang, Roi Holtzman, Yoonsoo Nam, and Ard A. Louis'
+---
