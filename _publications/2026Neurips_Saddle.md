@@ -1,3 +1,4 @@
+---
 title: "Saddle-to-Saddle Dynamics in Self-Supervised Shortcut Learning"
 collection: publications
 category: conferences
@@ -9,3 +10,4 @@ venue: 'NeurIPS 2026'
 paperurl: 'https://openreview.net/forum?id=gFQwJ1LW7D'
 bibtexurl: 'https://openreview.net/forum?id=gFQwJ1LW7D'
 #citation: 'Juhwan Kim, Yoonsoo Nam, and Sungyoon Lee'
+---
